@@ -23,6 +23,6 @@ Address any conflicts.
 
 ### Merging a pull request
 * After the required approvals and the pipelines are clear, the PR *author* should merge the PR
-* Post a link to the merge commit in Slack
+* Use the :merge: emoji on your original PR Slack announcement to indicate it has been merged
 * Be sure to tell everyone if your changes require any env changes or new migrations
 
