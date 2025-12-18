@@ -6,6 +6,9 @@ When starting to code on a new ticket:
 * Create a new branch beginning with the ticket number (no need for ORSP) followed by a short description, e.g. `3-add-db-constraints-to-users`
 (exception: truly small quick fixes can be made without a ticket and should be prefixed with `fix-`, e.g. `fix-typo-on-navbar`)
 
+### Descriptive Commit Messages
+Commit messages should be clear and in present tense ("add" vs "added"). Try to keep in mind that these messages need to make sense weeks from now to any member of the team. 
+
 ### Making a pull request
 * Before pushing, and at least daily while you're working, rebase your branch onto `main`.
 While in your working branch, you can use:
