@@ -4,7 +4,7 @@ When starting to code on a new ticket:
 * Make sure the ticket is assigned to you and moved to the In Progress column in Jira
 * Check that your `main` is up to date
 * Create a new branch beginning with the ticket number (no need for ORSP) followed by a short description, e.g. `3-add-db-constraints-to-users`
-(exception: truly small quick fixes can be made without a ticket and should be prefixed with `fix-`)
+(exception: truly small quick fixes can be made without a ticket and should be prefixed with `fix-`, e.g. `fix-typo-on-navbar`)
 
 ### Making a pull request
 * Before pushing, and at least daily while you're working, rebase your branch onto `main`.
