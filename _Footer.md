@@ -27,9 +27,10 @@ Register a new user (customer, loan_officer, or underwriter).
     "password_confirmation": "Password123!",
     "role": "customer"
   }
-}```
+} ```
 
 **Response (201 Created)**
+
 ```
 {
   "token": "eyJhbGciOiJIUzI1NiJ9...",
