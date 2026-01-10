@@ -17,7 +17,8 @@ POST `/signup`
 Register a new user (customer, loan_officer, or underwriter).
 
 **Request Body**
-```{
+```
+{
   "user": {
     "first_name": "John",
     "last_name": "Doe",
@@ -27,7 +28,8 @@ Register a new user (customer, loan_officer, or underwriter).
     "password_confirmation": "Password123!",
     "role": "customer"
   }
-} ```
+} 
+```
 
 **Response (201 Created)**
 
@@ -46,6 +48,7 @@ Register a new user (customer, loan_officer, or underwriter).
   }
 }
 ```
+
 **Error Response (422 Unprocessable Entity)**
 ```
 {
@@ -84,11 +87,13 @@ POST `/login`
 Description: Authenticate and receive JWT token. No authentication required
 
 **Request Body**
-```{
+```
+{
   "email": "john.doe@example.com",
   "password": "Password123!"
   }
-}```
+}
+```
 
 **Response (201 Created)**
 ```
@@ -155,7 +160,8 @@ empty or {}
 Success Response (200)
 
 **Response (201 Created)**
-```{
+```
+{
   "id": 1,
   "first_name": "John",
   "last_name": "Doe",
@@ -179,7 +185,8 @@ GET `/api/v1/users`
 empty ot {}
 
 **Response (201 Created)**
-```[
+```
+[
   {
     "id": 1,
     "first_name": "John",
@@ -207,13 +214,13 @@ empty ot {}
 `"You need to sign in or sign up before continuing." `
 
 or for cumstomer (does not have access to other user)
-```{
+```
+{
     "errors": [
         "Unauthorized"
     ]
-}```
-
-
+}
+```
 
 **6. Get Specific User**
 
@@ -230,7 +237,8 @@ Description: Get user by ID
 empty ot {}
 
 **Response (200 OK)**
-```{
+```
+{
   "id": 1,
   "first_name": "John",
   "last_name": "Doe",
@@ -239,14 +247,17 @@ empty ot {}
   "role": "customer",
   "created_at": "2026-01-09T22:17:21.638Z",
   "updated_at": "2026-01-09T22:17:21.638Z"
-} ```
+} 
+```
 
 **Error Response (422 Unprocessable Entity)**
-```{
+```
+{
     "errors": [
         "User not found"
     ]
-} ```
+} 
+```
 
 **7. Update User**
 
@@ -260,16 +271,19 @@ Description: Update user information
 **Parameters Required**:  User ID (integer) 
 
 **Request Body**
-``` {
+``` 
+{
   "user": {
     "first_name": "John",
     "last_name": "Doe",
     "phone_number": "1234567890"
   }
-}```
+}
+```
 
 **Response (200 OK)**
-```{
+```
+{
   "id": 1,
   "first_name": "John",
   "last_name": "Doe",
@@ -278,14 +292,17 @@ Description: Update user information
   "role": "customer",
   "created_at": "2026-01-09T22:17:21.638Z",
   "updated_at": "2026-01-09T22:17:21.638Z"
-} ```
+} 
+```
 
 **Error Response (422 Unprocessable Entity)**
-```{
+```
+{
     "errors": [
         "phone_number": ["is invalid"]
     ]
-} ```
+} 
+```
 
 **8. Delete User**
 
@@ -303,10 +320,12 @@ empty ot {}
 (Empty response body)
 
 **Error Response (401)**
-```{
+```
+{
     "errors": [
         "User not found"
     ]
-} ```
+} 
+```
 
 
